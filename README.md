@@ -176,19 +176,6 @@ statsmodels     # Modèles statistiques
 imbalanced-learn # Traitement des données déséquilibrées
 ```
 
-### Méthodologie de Code
-
-Bien que le code source ne soit pas inclus dans ce repository (les données étant propriétaires), la méthodologie complète est documentée dans le rapport PDF. Les principales étapes incluent :
-
-1. **Pré-traitement des données** : Nettoyage, gestion des valeurs manquantes, création de variables dérivées
-2. **Sélection de variables** : SelectKBest, RFECV, SelectFromModel
-3. **Modélisation** : Régression logistique, Random Forest, KNN, SVM, Réseaux de neurones
-4. **Traitement du déséquilibre** : Undersampling, Oversampling, SMOTE, Class Weights
-5. **Évaluation** : Métriques AUC, F-β scores, métrique profit personnalisée
-6. **Optimisation** : Temps de prédiction, quantité de données
-
----
-
 ## Visualisations Clés
 
 Le rapport contient plusieurs visualisations importantes :
@@ -199,33 +186,9 @@ Le rapport contient plusieurs visualisations importantes :
 
 ---
 
-## Points Clés du Projet
-
-### Défis Rencontrés
-
-1. **Déséquilibre des classes** : Sur-représentation massive des non-clics
-2. **Contrainte temporelle** : 50 ms maximum pour la prédiction
-3. **Optimisation du profit** : Nécessité de maximiser le profit, pas seulement l'accuracy
-
-### Solutions Apportées
-
-1. **Métriques adaptées** : Utilisation de métriques business (profit) plutôt que seulement accuracy
-2. **Class Weights** : Pondération efficace des classes sans perte de données
-3. **Sélection de variables** : Réduction de la dimensionnalité pour accélérer la prédiction
-4. **Optimisation des données** : Utilisation de 10% de la base suffit pour de bonnes performances
-
-### Enseignements
-
-- Importance d'une **méthodologie rigoureuse** en Data Science
-- Nécessité d'adapter les **métriques au problème métier**
-- Les **contraintes opérationnelles** (temps) peuvent influencer le choix du modèle
-- Les **solutions simples** (régression logistique) peuvent surpasser des modèles complexes
-
----
-
 ## Auteurs
 
-- **Dan ALLOUCHE**
+- **Dan Allouche**
 - **Daniel AMAR**
 - **Ryan BOUSTANY**
 - **Nathan BOYER**
@@ -254,17 +217,3 @@ Le rapport contient plusieurs visualisations importantes :
 - Les données d'entraînement et de test sont propriétaires de Criteo et ne sont pas publiques
 - Le code source n'est pas inclus dans ce repository pour des raisons de confidentialité
 - Le rapport complet avec tous les détails méthodologiques est disponible dans `rapport_final_Criteo.pdf`
-
----
-
-## Évolutions Possibles
-
-- Implémentation de modèles plus récents (XGBoost, LightGBM)
-- Exploration de techniques de feature engineering plus avancées
-- Optimisation hyperparamétrique plus poussée
-- Mise en production avec API REST pour les prédictions en temps réel
-
----
-
-**Dernière mise à jour** : 2020
-
